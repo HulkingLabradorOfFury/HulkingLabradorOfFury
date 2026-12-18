@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hello, I'm HulkingLabradorOfFury 🧠
 
-<!--
-**HulkingLabradorOfFury/HulkingLabradorOfFury** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught developer. There is always a bug.
 
-Here are some ideas to get you started:
+> Hi all — Android developer · Haskell · learning Bulgarian · history 🔧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I use
+
+- Julia, SQL & PostgreSQL, R, Go, Kotlin, Swift & iOS
+
+### About me
+
+- ⚡ Into origami and birdwatching
+- 💬 Ask me about web performance
+- 📍 Based in Portland
+
+### Currently
+
+- 📚 Learning PHP and OCaml
+- 🔨 Building my dotfiles
+- 🧪 Exploring APIs
+
+### Beyond code
+
+- Into photography and electronics
+- Trying to keep the plants alive
+
+### Things I'm into
+
+- debugging
+- self-hosting
+- distributed systems
